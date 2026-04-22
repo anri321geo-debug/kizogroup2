@@ -1,0 +1,254 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>kizofile1 — Premium Surface Engineering</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2">
+<link rel="shortcut icon" href="./favicon.svg?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&family=Noto+Sans+Georgian:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css?v=20260421b">
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-menu" onclick="closeMobile()">✕</button>
+  <a href="#hero" onclick="closeMobile()" data-i="nav_home">მთავარი</a>
+  <a href="#services" onclick="closeMobile()" data-i="nav_srv">სერვისები</a>
+  <a href="#gallery" onclick="closeMobile()" data-i="nav_proj">პროექტები</a>
+  <a href="#about" onclick="closeMobile()" data-i="nav_about">ჩვენ შესახებ</a>
+  <a href="#cta" onclick="closeMobile()" data-i="nav_contact">კონტაქტი</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo"><span class="dot"></span>KIZO<span style="color:var(--text);opacity:.6">.</span></a>
+  <ul class="nav-links">
+    <li><a href="#hero" data-i="nav_home">მთავარი</a></li>
+    <li><a href="#services" data-i="nav_srv">სერვისები</a></li>
+    <li><a href="#gallery" data-i="nav_proj">პროექტები</a></li>
+    <li><a href="#about" data-i="nav_about">ჩვენ შესახებ</a></li>
+    <li><a href="#cta" data-i="nav_contact">კონტაქტი</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:1.2rem">
+    <div class="lang-sw">
+      <button class="lang-btn" onclick="setLang('ka')">GE</button>
+      <button class="lang-btn" onclick="setLang('ru')">RU</button>
+      <button class="lang-btn active" onclick="setLang('en')">EN</button>
+    </div>
+    <button class="hamburger" onclick="openMobile()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-fx" id="heroFx30" aria-hidden="true"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-vignette"></div>
+  <div class="hero-c">
+    <div class="hero-badge"><span class="dot2"></span><span data-i="hero_badge">Premium Surface Engineering</span></div>
+    <h1 class="hero-title">
+      <span data-i="hero_t1" class="ol">KIZO</span><br>
+      <span data-i="hero_t2">GROUP</span>
+    </h1>
+    <p class="hero-sub" data-i="hero_sub">სიმტკიცე &nbsp;·&nbsp; სიზუსტე &nbsp;·&nbsp; გამძლეობა</p>
+    <div class="hero-acts">
+      <a href="#services" class="btn-g" data-i="hero_cta1">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        სერვისები
+      </a>
+      <a href="#gallery" class="btn-o" data-i="hero_cta2">პროექტები</a>
+    </div>
+  </div>
+  <div class="scroll-ind">
+    <span data-i="scroll">გადაახვიეთ</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="stats-grid">
+    <div class="stat-item" style="transition-delay:.0s">
+      <div class="stat-num" id="s1">15+</div>
+      <div class="stat-lbl" data-i="stat1_lbl">წლიანი გამოცდილება</div>
+    </div>
+    <div class="stat-item" style="transition-delay:.12s">
+      <div class="stat-num" id="s2">300+</div>
+      <div class="stat-lbl" data-i="stat2_lbl">დასრულებული პროექტი</div>
+    </div>
+    <div class="stat-item" style="transition-delay:.24s">
+      <div class="stat-num" id="s3">20+</div>
+      <div class="stat-lbl" data-i="stat3_lbl">კვალიფიციური სპეციალისტი</div>
+    </div>
+    <div class="stat-item" style="transition-delay:.36s">
+      <div class="stat-num" id="s4">1</div>
+      <div class="stat-lbl" data-i="stat4_lbl">ქვეყანა</div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" style="background:var(--bg)">
+<div class="s-wrap">
+  <div class="srv-head">
+    <div class="reveal-l">
+      <div class="s-label" data-i="srv_label">ჩვენი სერვისები</div>
+      <h2 class="s-title" data-i="srv_title">რა გავაკეთეთ<br><span style="color:var(--gold-l)">თქვენთვის</span></h2>
+    </div>
+    <div class="reveal-r">
+      <p class="s-desc" data-i="srv_desc">ჩვენ გვაქვს 15 წლის გამოცდილება ბეტონის განმტკიცებაში, ნაპრალების შეკეთებაში და სტრუქტურული სამუშაოების ფართო სპექტრში.</p>
+      <a href="#cta" class="btn-g" style="margin-top:2rem;display:inline-flex" data-i="srv_cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        კონსულტაცია
+      </a>
+    </div>
+  </div>
+  <div class="srv-grid" id="srvGrid">
+    <!-- rendered by JS -->
+  </div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gal-head reveal">
+    <div class="s-label" data-i="gal_label">ჩვენი პროექტები</div>
+    <h2 class="s-title" data-i="gal_title">შესრულებული<br><span style="color:var(--gold-l)">სამუშაოები</span></h2>
+  </div>
+  <div class="gal-scene">
+    <div class="gal-track" id="galTrack">
+      <!-- rendered by JS -->
+    </div>
+  </div>
+  <div class="gal-ctrl">
+    <button class="gal-btn" id="galPrev" aria-label="previous">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    </button>
+    <div class="gal-dots" id="galDots"></div>
+    <button class="gal-btn" id="galNext" aria-label="next">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="background:var(--bg)">
+<div class="s-wrap">
+  <div class="about-grid">
+    <div class="reveal-l">
+      <div class="about-vis">
+        <div class="about-img-main" id="aboutVis"></div>
+        <div class="about-corner">
+          <div class="cn">15+</div>
+          <div class="cl" data-i="ab_corner">წლიანი გამოცდილება</div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-r">
+      <div class="s-label" data-i="ab_label">ჩვენ შესახებ</div>
+      <h2 class="s-title" data-i="ab_title">ხარისხი — ჩვენი<br><span style="color:var(--gold-l)">ფუნდამენტი</span></h2>
+      <p class="s-desc" data-i="ab_desc">Kizo Group delivers cement tightening, concrete polishing, and surface restoration with strict quality control and clean site delivery.</p>
+      <ul class="feat-list" id="featList">
+        <!-- rendered by JS -->
+      </ul>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+<div class="cta-fx" id="ctaFx10" aria-hidden="true"></div>
+<div class="s-wrap" style="position:relative;z-index:1">
+  <div class="s-label" style="justify-content:center" data-i="cta_label">კონტაქტი</div>
+  <h2 class="cta-t reveal" data-i="cta_title">მოგვწერეთ<br><span style="color:var(--gold-l)">დღესვე</span></h2>
+  <p class="cta-d reveal" data-i="cta_desc">უფასო კონსულტაცია და ღირებულების კვლევა — 24 საათში</p>
+  <div class="reveal cta-actions">
+    <a href="mailto:geo123lion@gmail.com" class="btn-g" style="font-size:.82rem">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+      <span data-i="cta_btn">ახლავე მოგვწერეთ</span>
+    </a>
+    <a href="https://www.facebook.com/profile.php?id=100071926981164" class="btn-fb" target="_blank" rel="noopener noreferrer">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.3l.4-3h-2.7V9.2c0-.9.3-1.5 1.6-1.5h1.2V5c-.2 0-.9-.1-1.8-.1-2.3 0-3.8 1.3-3.8 3.9V11H8v3h2.5v7h3z"/></svg>
+      <span data-i="cta_btn_fb">Visit Facebook Page</span>
+    </a>
+    <a href="tel:+995555123456" class="btn-phone">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.3 19.3 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.8 2.6a2 2 0 0 1-.5 2.1L8.1 9.7a16 16 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2.1-.5c.8.4 1.7.7 2.6.8a2 2 0 0 1 1.7 2z"/></svg>
+      <span data-i="cta_btn_phone">Call +995 555 12 34 56</span>
+    </a>
+  </div>
+  <div class="contact-grid reveal">
+    <div class="contact-card">
+      <span class="cc-icon">📍</span>
+      <div class="cc-lbl" data-i="cc1_lbl">მისამართი</div>
+      <div class="cc-val" data-i="cc1_val">თბილისი, რუსთაველის 45</div>
+    </div>
+    <div class="contact-card">
+      <span class="cc-icon">📞</span>
+      <div class="cc-lbl" data-i="cc2_lbl">ტელეფონი</div>
+      <div class="cc-val">+995 555 12 34 56</div>
+    </div>
+    <div class="contact-card">
+      <span class="cc-icon">✉️</span>
+      <div class="cc-lbl" data-i="cc3_lbl">ელ. ფოსტა</div>
+      <div class="cc-val">geo123lion@gmail.com</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-grid">
+    <div>
+      <span class="ft-logo">KIZO</span>
+      <p class="ft-desc" data-i="ft_desc">Cement tightening, concrete polishing, and surface restoration for long-term performance.</p>
+      <div style="display:flex;gap:.75rem;flex-wrap:wrap">
+        <a href="#" style="color:var(--muted);font-size:.75rem;transition:color .3s" onmouseover="this.style.color='var(--gold-l)'" onmouseout="this.style.color='var(--muted)'">Facebook</a>
+        <a href="#" style="color:var(--muted);font-size:.75rem;transition:color .3s" onmouseover="this.style.color='var(--gold-l)'" onmouseout="this.style.color='var(--muted)'">Instagram</a>
+        <a href="#" style="color:var(--muted);font-size:.75rem;transition:color .3s" onmouseover="this.style.color='var(--gold-l)'" onmouseout="this.style.color='var(--muted)'">LinkedIn</a>
+      </div>
+    </div>
+    <div>
+      <div class="ft-h" data-i="ft_h1">სერვისები</div>
+      <ul class="ft-links" id="ftLinks1"></ul>
+    </div>
+    <div>
+      <div class="ft-h" data-i="ft_h2">კომპანია</div>
+      <ul class="ft-links">
+        <li><a href="#about" data-i="ft_about">ჩვენ შესახებ</a></li>
+        <li><a href="#gallery" data-i="ft_proj">პროექტები</a></li>
+        <li><a href="#" data-i="ft_careers">კარიერა</a></li>
+        <li><a href="#" data-i="ft_cert">სერტიფიკატები</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-h" data-i="ft_h3">კონტაქტი</div>
+      <ul class="ft-links">
+        <li><a href="tel:+995555123456">+995 555 12 34 56</a></li>
+        <li><a href="mailto:geo123lion@gmail.com">geo123lion@gmail.com</a></li>
+        <li><a href="#" data-i="ft_addr">თბილისი, საქართველო</a></li>
+        <li><a href="#" data-i="ft_hours">ორ–შაბ: 09:00–18:00</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <span data-i="ft_copy">© 2026 KIZO GROUP. All rights reserved.</span>
+    <span data-i="ft_reg">Surface Engineering Division</span>
+  </div>
+</footer>
+
+<script src="./script.js?v=20260421b"></script>
+</body>
+</html>
+
+
+
+
+
+
